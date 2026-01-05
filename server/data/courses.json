@@ -1,0 +1,23 @@
+[
+    {
+        "id": "1",
+        "title": "Mathematics",
+        "description": "Learn Algebra, Calculus, and more.",
+        "icon": "Calculate",
+        "subMaterials": [
+            {
+                "id": "m1",
+                "title": "Algebra Basics",
+                "videoUrl": "https://www.youtube.com/embed/grnP3mduZkM",
+                "content": "Introduction to Algebra..."
+            }
+        ]
+    },
+    {
+        "id": "2",
+        "title": "Science",
+        "description": "Physics, Chemistry, and Biology.",
+        "icon": "FlaskConical",
+        "subMaterials": []
+    }
+]

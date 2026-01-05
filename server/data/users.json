@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "username": "student1",
+    "email": "student@test.com",
+    "password": "password123", 
+    "role": "student",
+    "progress": []
+  },
+  {
+    "id": "2",
+    "username": "teacher1",
+    "email": "teacher@test.com",
+    "password": "admin123",
+    "role": "admin",
+    "progress": []
+  }
+]
